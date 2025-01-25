@@ -2,7 +2,7 @@
 * Kurt Pagal
 * Gabrielle Dela Cruz
 * Dawson Epp
-* Saltan Lawal
+* Sultan Lawal
 * Minh Nguyen
 
 # Theme: "Bubble"
